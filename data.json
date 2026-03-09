@@ -1,0 +1,71 @@
+{
+  "bookings": [
+    {
+      "id": 1,
+      "name": "Adarsh Yalakanti",
+      "email": "Yalakantiadarsh@gmail.com",
+      "phone": "9169753411",
+      "date": "2026-03-09",
+      "time": "09:00",
+      "project_type": "Brand New Website",
+      "message": "f",
+      "status": "pending",
+      "created_at": "2026-03-09T02:04:28.185Z"
+    }
+  ],
+  "messages": [],
+  "availability": {
+    "days": {
+      "Mon": false,
+      "Tue": false,
+      "Wed": false,
+      "Thu": false,
+      "Fri": false,
+      "Sat": true,
+      "Sun": true
+    },
+    "times": [
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "13:00",
+      "13:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00",
+      "16:30",
+      "17:00",
+      "08:00",
+      "18:00",
+      "18:30",
+      "17:30",
+      "12:30",
+      "12:00",
+      "08:30"
+    ],
+    "blockedDates": []
+  },
+  "settings": {
+    "name": "Adarsh Yalakanti",
+    "email": "adarshyalakanti@gmail.com",
+    "phone": "(916) 975-3411",
+    "duration": 30
+  },
+  "admins": [
+    {
+      "id": 1,
+      "username": "Aday",
+      "password_hash": "$2a$10$FAnHgmNo0rKwFONGvAiduOF/Di.90IUsKwZFni875ddkhX67zq9kC",
+      "created_at": "2026-03-09T01:44:03.239Z"
+    }
+  ],
+  "_nextId": {
+    "booking": 2,
+    "message": 1
+  }
+}
